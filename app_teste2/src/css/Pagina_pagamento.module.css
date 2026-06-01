@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Berkshire+Swash&display=swap');
+
+.titulo {
+  color: black;
+  margin: auto;
+  text-align: center;
+  margin-top: 185px;
+  font-family: 'Berkshire Swash';
+}
+
+.secao{
+    width: 90%;
+    height: 600px;
+    background-color:aquamarine;
+    margin: auto;
+   margin-top: 50px;
+}
